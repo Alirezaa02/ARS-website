@@ -5,7 +5,7 @@ import { industries } from "../data/industries";
 
 export default function Industries() {
   useSEO({
-    title: "Industries — ARS",
+    title: "Industries — AI Customer Service for Trades | ARS",
     description:
       "AI customer service systems built for your industry — see how ARS helps trades and service businesses across Australia stop missing work.",
     path: "/industries",

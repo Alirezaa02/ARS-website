@@ -38,9 +38,9 @@ export default function Services() {
     <section className="section">
       <Reveal className="max-w-2xl">
         <span className="eyebrow">Services</span>
-        <h2 className="mt-5 font-display text-3xl font-bold tracking-tight text-white md:text-4xl">
+        <h1 className="mt-5 font-display text-3xl font-bold tracking-tight text-white md:text-4xl">
           Two ways ARS helps you win more work
-        </h2>
+        </h1>
         <p className="mt-4 text-slate-400">
           A new website, the AI system, or both together — everything's built for you and
           tuned to how your business already runs.

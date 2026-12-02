@@ -49,14 +49,17 @@ const plans = [
 ];
 
 export default function Pricing({ compact = false }) {
+  // Standalone on /pricing this is the page's one <h1>; embedded (compact) on Home,
+  // where Hero already renders the page's <h1>, it stays an <h2>.
+  const Heading = compact ? "h2" : "h1";
   return (
     <section id="pricing" className={compact ? "section" : "pt-36 pb-24"}>
       <div className={compact ? "" : "mx-auto max-w-6xl px-6"}>
         <Reveal className="mx-auto max-w-2xl text-center">
           <span className="eyebrow">Pricing</span>
-          <h2 className="mt-5 font-display text-3xl font-bold tracking-tight text-white md:text-4xl">
+          <Heading className="mt-5 font-display text-3xl font-bold tracking-tight text-white md:text-4xl">
             Simple pricing that pays for itself in one saved job
-          </h2>
+          </Heading>
           <p className="mt-4 text-slate-400">
             A one-off setup fee to build and tune everything around your business, then a
             flat monthly subscription. No lock-in, no surprises.
