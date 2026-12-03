@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 
 function FAQItem({ q, a }) {
   const [open, setOpen] = useState(false);
@@ -8,6 +8,7 @@ function FAQItem({ q, a }) {
     <div className="glass glass-hover rounded-2xl p-6">
       <button
         onClick={() => setOpen((v) => !v)}
+        aria-expanded={open}
         className="flex w-full items-center justify-between gap-4 text-left"
       >
         <span className="font-display text-base font-semibold text-white">{q}</span>
@@ -21,19 +22,16 @@ function FAQItem({ q, a }) {
           <path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       </button>
-      <AnimatePresence initial={false}>
-        {open && (
-          <motion.div
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: "auto", opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.3, ease: "easeInOut" }}
-            className="overflow-hidden"
-          >
-            <p className="mt-3 text-sm leading-relaxed text-slate-400">{a}</p>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {/* Always rendered (not mount/unmount) so the answer is in the static HTML
+          crawlers and AI tools read, not just revealed to a visitor who clicks. */}
+      <motion.div
+        initial={false}
+        animate={{ height: open ? "auto" : 0, opacity: open ? 1 : 0 }}
+        transition={{ duration: 0.3, ease: "easeInOut" }}
+        className="overflow-hidden"
+      >
+        <p className="mt-3 text-sm leading-relaxed text-slate-400">{a}</p>
+      </motion.div>
     </div>
   );
 }

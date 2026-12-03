@@ -5,7 +5,7 @@ import { blogPosts } from "../data/blogPosts";
 
 export default function Blog() {
   useSEO({
-    title: "Blog — ARS",
+    title: "Blog — AI Customer Service Tips for Australian Trades | ARS",
     description:
       "Guides on AI customer service, missed-call automation, and websites for Australian small businesses.",
     path: "/blog",

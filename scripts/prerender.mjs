@@ -53,6 +53,13 @@ async function main() {
   const browser = await launchBrowser();
   const page = await browser.newPage();
 
+  // Lets components (e.g. the hero's animated stats) detect prerendering and
+  // render their final value immediately instead of their pre-animation start
+  // state, since this headless pass never scrolls anything into view.
+  await page.addInitScript(() => {
+    window.__ARS_PRERENDER__ = true;
+  });
+
   // Third-party widgets (Calendly) must not be allowed to actually initialize
   // during prerendering: it would create a live iframe addressed to this local
   // preview server's own origin, and that stale, wrongly-addressed iframe would

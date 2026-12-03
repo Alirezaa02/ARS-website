@@ -83,7 +83,7 @@ export default function Pricing({ compact = false }) {
                     Recommended
                   </span>
                 )}
-                <h3 className="font-display text-xl font-semibold text-white">{p.name}</h3>
+                <h2 className="font-display text-xl font-semibold text-white">{p.name}</h2>
                 <p className="mt-2 min-h-[48px] text-sm text-slate-400">{p.blurb}</p>
 
                 <div className="mt-6 border-t border-white/5 pt-6">

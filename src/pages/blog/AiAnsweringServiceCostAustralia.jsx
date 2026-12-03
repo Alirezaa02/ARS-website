@@ -120,7 +120,7 @@ export default function AiAnsweringServiceCostAustralia() {
           <ul className={ul}>
             <li>
               <strong className="text-slate-300">Solo operator, just stop missing enquiries</strong> —
-              expect around $150/month plus a setup fee from around $990. This handles email
+              expect around $150/month plus a setup fee of $990. This handles email
               and web-form enquiries and saves every lead so nothing gets lost.
             </li>
             <li>

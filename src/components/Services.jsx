@@ -66,7 +66,7 @@ export default function Services() {
               <span className="font-mono text-xs uppercase tracking-widest text-accent">
                 {s.tag}
               </span>
-              <h3 className="mt-3 font-display text-2xl font-semibold text-white">{s.title}</h3>
+              <h2 className="mt-3 font-display text-2xl font-semibold text-white">{s.title}</h2>
               <p className="mt-3 leading-relaxed text-slate-400">{s.body}</p>
               <ul className="mt-6 space-y-3">
                 {s.points.map((p) => (

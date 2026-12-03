@@ -6,6 +6,9 @@ const field =
   "w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-sm text-white placeholder-slate-500 outline-none transition-all focus:border-accent/50 focus:bg-white/[0.05] focus:ring-2 focus:ring-accent/20";
 
 export default function Contact({ standalone = false }) {
+  // Standalone on /contact this is the page's one <h1>; embedded on Home,
+  // where Hero already renders the page's <h1>, it stays an <h2>.
+  const Heading = standalone ? "h1" : "h2";
   const [sent, setSent] = useState(false);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState("");
@@ -42,9 +45,9 @@ export default function Contact({ standalone = false }) {
         <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
           <Reveal>
             <span className="eyebrow">Contact</span>
-            <h2 className="mt-5 font-display text-3xl font-bold tracking-tight text-white md:text-4xl">
+            <Heading className="mt-5 font-display text-3xl font-bold tracking-tight text-white md:text-4xl">
               Tell me about your business
-            </h2>
+            </Heading>
             <p className="mt-4 text-slate-400">
               Send a few details and I'll come back to you with how ARS would fit — usually
               within a business day.
