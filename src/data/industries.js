@@ -22,8 +22,8 @@ export const industries = [
     slug: "construction",
     category: "Trades",
     name: "Building & Construction",
-    headline: "AI for Builders & Construction Companies in Australia",
-    headlineAccent: "Construction Companies",
+    headline: "AI Receptionist for Construction in Australia",
+    headlineAccent: "Construction",
     subheadline: "Answer every enquiry, chase every invoice, without adding admin.",
     intro:
       "You're on site, not by a screen. ARS builds AI systems that answer enquiries, read the paperwork, and keep clients updated — so you can stay on the build.",
@@ -150,8 +150,8 @@ export const industries = [
     slug: "electrical",
     category: "Trades",
     name: "Electrical",
-    headline: "AI for Electrical Contractors in Australia",
-    headlineAccent: "Electrical Contractors",
+    headline: "AI Receptionist for Electricians in Australia",
+    headlineAccent: "Electricians",
     subheadline: "Answer every call, even the ones that come in mid-job.",
     intro:
       "You can't answer the phone with both hands in a switchboard. ARS builds AI systems that answer every call, qualify the job, and get it booked in — without you touching your phone.",
@@ -278,7 +278,7 @@ export const industries = [
     slug: "plumbing",
     category: "Trades",
     name: "Plumbing",
-    headline: "AI for Plumbers in Australia",
+    headline: "AI Receptionist for Plumbers in Australia",
     headlineAccent: "Plumbers",
     subheadline: "Answer every call — burst pipe at 2am or not.",
     intro:
@@ -405,8 +405,8 @@ export const industries = [
     slug: "air-conditioning",
     category: "Trades",
     name: "Air Conditioning",
-    headline: "AI for HVAC & Air Conditioning Businesses in Australia",
-    headlineAccent: "Air Conditioning Businesses",
+    headline: "AI Receptionist for Air Conditioning in Australia",
+    headlineAccent: "Air Conditioning",
     subheadline: "Handle the summer surge without missing a single call.",
     intro:
       "When temperatures spike, enquiries triple. ARS builds AI systems that answer every call, book every job, and keep your technicians focused on installs — not the phone.",
@@ -531,8 +531,8 @@ export const industries = [
     slug: "pest-control",
     category: "Trades",
     name: "Pest Control",
-    headline: "AI Answering Service for Pest Control Businesses in Australia",
-    headlineAccent: "Pest Control Businesses",
+    headline: "AI Receptionist for Pest Control in Australia",
+    headlineAccent: "Pest Control",
     subheadline: "Never miss an after-hours callout again.",
     intro:
       "Pests don't wait for business hours, and neither do your competitors. ARS builds AI systems that answer every call, qualify the job, and book treatments — without you picking up at 10pm.",
@@ -657,8 +657,8 @@ export const industries = [
     slug: "curtains-and-blinds",
     category: "Trades",
     name: "Curtains & Blinds",
-    headline: "AI for Curtains & Blinds Businesses in Australia",
-    headlineAccent: "Curtains & Blinds Businesses",
+    headline: "AI Receptionist for Curtains & Blinds in Australia",
+    headlineAccent: "Curtains & Blinds",
     subheadline: "Book the measure, send the quote, close the job — automatically.",
     intro:
       "Customers shop around before they buy curtains or blinds. ARS builds AI systems that answer every enquiry, book the measurement, and get the quote out before they choose someone else.",
@@ -783,8 +783,8 @@ export const industries = [
     slug: "mechanics",
     category: "Trades",
     name: "Mechanics",
-    headline: "AI for Auto Mechanics & Workshops in Australia",
-    headlineAccent: "Auto Mechanics & Workshops",
+    headline: "AI Receptionist for Mechanics in Australia",
+    headlineAccent: "Mechanics",
     subheadline: "Book more services without leaving the workshop floor.",
     intro:
       "You can't answer the phone with your hands under a bonnet. ARS builds AI systems that answer every call, book the service, and chase what needs chasing — without pulling you off the tools.",
@@ -909,7 +909,7 @@ export const industries = [
     slug: "real-estate",
     category: "Property",
     name: "Real Estate",
-    headline: "AI Receptionist & Lead Qualification for Real Estate Agents in Australia",
+    headline: "AI Receptionist for Real Estate Agents in Australia",
     headlineAccent: "Real Estate Agents",
     subheadline: "Never let a seller lead go unanswered again.",
     intro:
@@ -1035,7 +1035,7 @@ export const industries = [
     slug: "accounting-and-finance",
     category: "Professional Services",
     name: "Accounting & Finance",
-    headline: "AI Automation & Answering Service for Accounting Firms in Australia",
+    headline: "AI Receptionist for Accounting Firms in Australia",
     headlineAccent: "Accounting Firms",
     subheadline: "Onboard clients in minutes, not hours.",
     intro:
@@ -1161,7 +1161,7 @@ export const industries = [
     slug: "restaurants",
     category: "Hospitality",
     name: "Restaurants",
-    headline: "AI for Restaurants & Cafes in Australia",
+    headline: "AI Receptionist for Restaurants & Cafes in Australia",
     headlineAccent: "Restaurants & Cafes",
     subheadline: "Take the booking, even when the floor's slammed.",
     intro:
@@ -1287,8 +1287,8 @@ export const industries = [
     slug: "parts-suppliers",
     category: "Trade Suppliers",
     name: "Parts Suppliers",
-    headline: "AI for Parts Suppliers & Trade Wholesalers in Australia",
-    headlineAccent: "Parts Suppliers & Trade Wholesalers",
+    headline: "AI Receptionist for Parts Suppliers in Australia",
+    headlineAccent: "Parts Suppliers",
     subheadline: "Answer the phone during the counter rush, not after it.",
     intro:
       "Tradies want a stock answer now, not a callback. ARS builds AI systems that answer enquiries, keep trade accounts moving, and chase what needs chasing — without pulling anyone off the counter.",
@@ -1413,8 +1413,8 @@ export const industries = [
     slug: "barbershops",
     category: "Personal Care",
     name: "Barbershops",
-    headline: "AI for Barbershops & Hair Salons in Australia",
-    headlineAccent: "Barbershops & Hair Salons",
+    headline: "AI Receptionist for Barbershops & Salons in Australia",
+    headlineAccent: "Barbershops & Salons",
     subheadline: "Fill every chair, even when you're mid-cut.",
     intro:
       "You can't answer the phone with scissors in hand. ARS builds AI systems that answer every call, book the appointment, and keep chairs full — without pulling you away from a client.",

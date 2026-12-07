@@ -90,7 +90,7 @@ export default function Hero() {
           <motion.div variants={fadeUp}>
             <span className="eyebrow">
               <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-              AI customer service · Built in Brisbane
+              AI Receptionist · Built in Brisbane
             </span>
           </motion.div>
 

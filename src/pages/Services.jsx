@@ -5,7 +5,7 @@ import { useSEO } from "../lib/seo";
 
 export default function Services() {
   useSEO({
-    title: "Services — AI Customer Service & Websites | ARS",
+    title: "Services — AI Receptionist & Websites | ARS",
     description:
       "Two ways ARS helps Australian small businesses win more work: an AI system that answers calls and books jobs automatically, and custom business websites.",
     path: "/services",

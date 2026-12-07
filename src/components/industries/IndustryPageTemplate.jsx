@@ -27,7 +27,7 @@ export default function IndustryPageTemplate({ industry }) {
 
   const path = `/industries/${slug}`;
   const title = `${headline} | ARS`;
-  const description = `${subheadline} ARS builds custom AI customer service systems for ${name.toLowerCase()} businesses in Australia.`;
+  const description = `${subheadline} ARS builds a custom AI receptionist for ${name.toLowerCase()} businesses in Australia.`;
 
   useSEO({ title, description, path, image: "/og-industries.png" });
 

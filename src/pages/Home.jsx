@@ -9,7 +9,7 @@ import { useSEO } from "../lib/seo";
 
 export default function Home() {
   useSEO({
-    title: "ARS — AI customer service for Australian small business",
+    title: "ARS — AI Receptionist for Australian Small Business",
     description:
       "ARS builds AI customer service systems for Australian small businesses — capture every enquiry, answer missed calls, and book jobs automatically into Outlook.",
     path: "/",
