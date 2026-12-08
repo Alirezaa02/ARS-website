@@ -87,7 +87,7 @@ export default function AiAnsweringServiceCostAustralia() {
             AI answering and customer service systems for Australian small businesses typically
             run as a <strong className="text-slate-300">one-off setup fee plus a flat monthly
             subscription</strong>. At ARS, plans start at{" "}
-            <strong className="text-slate-300">$150/month with a $990 one-off setup</strong>,
+            <strong className="text-slate-300">$150/month with an $890 one-off setup</strong>,
             and scale up from there depending on how much you need the system to do.
           </p>
           <p className={p}>
@@ -120,7 +120,7 @@ export default function AiAnsweringServiceCostAustralia() {
           <ul className={ul}>
             <li>
               <strong className="text-slate-300">Solo operator, just stop missing enquiries</strong> —
-              expect around $150/month plus a setup fee of $990. This handles email
+              expect around $150/month plus a setup fee of $890. This handles email
               and web-form enquiries and saves every lead so nothing gets lost.
             </li>
             <li>

@@ -125,7 +125,7 @@ export default function AiForPlumbingBusinesses() {
 
           <h2 className={h2}>What it costs</h2>
           <p className={p}>
-            ARS plans start at <strong className="text-slate-300">$150/month with a $990
+            ARS plans start at <strong className="text-slate-300">$150/month with an $890
             one-off setup</strong>, no per-call charge and no lock-in, typically live in{" "}
             <strong className="text-slate-300">2–4 weeks</strong>.
           </p>

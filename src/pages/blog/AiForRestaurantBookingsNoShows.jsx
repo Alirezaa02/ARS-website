@@ -127,7 +127,7 @@ export default function AiForRestaurantBookingsNoShows() {
           <p className={p}>
             One re-booked no-show or one after-hours reservation that didn't slip through
             usually covers the monthly cost on its own. ARS plans for a system like this start
-            at <strong className="text-slate-300">$150/month with a $990 one-off setup</strong>,
+            at <strong className="text-slate-300">$150/month with an $890 one-off setup</strong>,
             with no per-call charge and no lock-in — and typically go live in{" "}
             <strong className="text-slate-300">2–4 weeks</strong>.
           </p>

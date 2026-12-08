@@ -6,7 +6,7 @@ const plans = [
   {
     name: "Starter",
     blurb: "For a solo operator who just needs to stop missing enquiries.",
-    setup: "$990",
+    setup: "$890",
     setupNote: "Connecting your inbox and web forms, tuning the AI to your business.",
     monthly: "$150",
     features: [
@@ -20,7 +20,7 @@ const plans = [
   {
     name: "Growth",
     blurb: "The full system for a busy business that lives and dies by its bookings.",
-    setup: "$2,000",
+    setup: "$1,800",
     setupNote: "Everything in Starter, plus training the phone AI and wiring up calendar booking.",
     monthly: "$300",
     featured: true,
@@ -35,7 +35,7 @@ const plans = [
   {
     name: "Complete",
     blurb: "AI system plus a custom website built to feed it, done end to end.",
-    setup: "$3,500",
+    setup: "$3,150",
     setupNote: "Everything in Growth, plus designing and building your website.",
     monthly: "$450",
     features: [
