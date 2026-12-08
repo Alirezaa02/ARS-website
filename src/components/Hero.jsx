@@ -116,9 +116,9 @@ export default function Hero() {
                 <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </Link>
-            <Link to="/services" className="btn-ghost">
-              See how it works
-            </Link>
+            <a href="#how-it-works" className="btn-ghost">
+              Watch the video
+            </a>
           </motion.div>
 
           <motion.div variants={fadeUp} className="mt-12 grid max-w-lg grid-cols-3 gap-6">

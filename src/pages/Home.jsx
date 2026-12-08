@@ -1,4 +1,5 @@
 import Hero from "../components/Hero";
+import VideoExplainer from "../components/VideoExplainer";
 import HowItWorks from "../components/HowItWorks";
 import Features from "../components/Features";
 import Pricing from "../components/Pricing";
@@ -18,6 +19,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <VideoExplainer />
       <HowItWorks />
       <Features />
       <Pricing compact />
